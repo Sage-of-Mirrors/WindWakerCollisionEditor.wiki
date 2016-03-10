@@ -1,0 +1,1 @@
+This is a placeholder page that will later contain information about the editor's features.
