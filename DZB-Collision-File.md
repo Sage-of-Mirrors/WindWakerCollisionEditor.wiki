@@ -1,0 +1,1 @@
+This is a placeholder for a spec on The Wind Waker's native collision format, .dzb.
