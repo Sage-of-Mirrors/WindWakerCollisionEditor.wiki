@@ -34,7 +34,7 @@ To-do
 
 ##Viewport
 
-The viewport displays the currently loaded collision mesh. Since the collision data is based on triangles, the model is displayed as a collection of them. Below is a table showing what each key does when pressed in the viewport.
+The viewport displays the currently loaded collision mesh. Since the collision data is based on triangles, the model is displayed as a collection of them. Below is a table showing what each key does when pressed while the viewport is in focus.
 
 Input | Action
   --- | ---
