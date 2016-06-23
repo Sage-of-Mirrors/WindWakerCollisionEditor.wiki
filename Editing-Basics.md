@@ -1,3 +1,5 @@
+This page documents how the editor's UI works.
+
 **Table of Contents**
 
 * [The UI](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#the-ui)
@@ -7,6 +9,8 @@
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
  * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc-settings)
 
+<br>
+<br>
 ![The editor](http://i.imgur.com/Yaz7QUS.png)
 
 #The UI
