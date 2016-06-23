@@ -8,6 +8,8 @@ This page documents how the editor's UI works.
  * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision-properties)
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
  * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc-settings)
+    * [Camera Movement Speed](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#camera-movement-speed)
+    * [Selection Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#selection-type)
 
 <br>
 <br>
@@ -37,7 +39,7 @@ Input | Action
     D | Move right
     Q | Move down
     E | Move up
-Press and hold SPACEBAR while moving | Boost current movement speed
+Press and hold SHIFT while moving | Boost current movement speed
     R | Change triangle selection type (Triangle -> Group -> Category)
     F | Focus camera on selected triangles
     + | Increase base movement speed
@@ -55,3 +57,17 @@ CTRL+Q | Recategorize selected triangles into new category
 ##Hierarchy Settings
 
 ##Misc. Settings
+
+The Misc. Settings panel displays two fields: Camera Movement Speed and Selection Type.
+
+### Camera Movement Speed
+Camera movement speed is the rate at which the camera will move when the W/A/S/D/Q/E keys are pressed. A higher number will move faster, while a lower number will move slower. This property can be changed by pressing the + and - keys in the viewport, but it can also be set manually by clicking the up/down arrows on the box or clicking on the number and typing in a new one.
+
+### Selection Type
+Selection type determines how triangles will be selected when they are clicked on. There are 3 selection types:
+
+* **Triangle**: Selects individual triangles.
+* **Group**: Selects multiple triangles at the group hierarchy level.
+* **Category**: Selects multiple triangles at the category hierarchy level.
+
+Selection type can be changed by pressing the R key in the viewport, but it can also be set manually by clicking on the dropdown box and selecting a type from the list.
