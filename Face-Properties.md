@@ -1,1 +1,0 @@
-This is a placeholder for brief descriptions of the properties of faces that are editable with the editor.
