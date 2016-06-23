@@ -1,0 +1,1 @@
+This is a placeholder page for a tutorial on how to use this tool to create a simple collision mesh.
