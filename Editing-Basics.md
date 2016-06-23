@@ -1,6 +1,6 @@
 **Table of Contents**
 
-* [The UI]()
+* [The UI](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#the-ui)
 
 ![The editor](http://i.imgur.com/Yaz7QUS.png)
 
