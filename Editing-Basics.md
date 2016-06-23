@@ -7,7 +7,7 @@ This page documents how the editor's UI works.
  * [Viewport](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#viewport)
  * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision-properties)
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
-    * [Surface Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#surface-type)
+    * [Terrain Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#terrain-type)
     * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#room-number)
     * [Name](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#name)
  * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc-settings)
@@ -65,11 +65,11 @@ To-do
 
 This shows data for the currently selected node in the Hierarchy View. There are three fields: Surface Type, Room Number, and Name.
 
-###Surface Type
+###Terrain Type
 
 This is the most important property in this panel. It determines if the node and all of its children act like solid ground, water, or lava. This is the only place that this is specified - **it is not specified in Collision Properties!**
 
-Note that no matter what the surface types of children associated with a node are set to, they will always have the surface type of their parent node.
+Note that no matter what the terrain types of children associated with a node are set to, they will always have the surface type of their parent node.
 
 ###Room Number
 
