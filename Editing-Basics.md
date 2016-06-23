@@ -27,6 +27,29 @@ The collision editor's UI is divided into several parts in order to represent th
 
 ##Viewport
 
+The viewport displays the currently loaded collision mesh. 
+
+Input | Action
+  --- | ---
+    W | Move forward
+    A | Move left
+    S | Move backward
+    D | Move right
+    Q | Move down
+    E | Move up
+    R | Change triangle selection type (Triangle -> Group -> Category)
+    F | Focus camera on selected triangles
+Press and hold SPACEBAR while moving | Boost current movement speed
+    + | Increase base movement speed
+    - | Decrease base movement speed
+Right Click | Select/deselect triangle
+Press and hold Left Mouse Button and drag | Rotate view
+Mouse Wheel Forward | Zoom in
+Mouse Wheel Backward | Zoom out
+CTRL+Right Click | Select multiple triangles
+CTRL+G | Regroup selected triangles into new group
+CTRL+Q | Recategorize selected triangles into new category
+
 ##Collision Properties
 
 ##Hierarchy Settings
