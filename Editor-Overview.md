@@ -2,21 +2,21 @@ This page documents how the editor's UI works.
 
 **Table of Contents**
 
-* [The UI](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#the-ui)
- * [Hierarchy View](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-view)
- * [Viewport](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#viewport)
- * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision-properties)
-    * [Camera](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#camera)
-    * [Collision](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision)
-    * [Misc](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc)
-    * [Path](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#path)
- * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
-    * [Terrain Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#terrain-type)
-    * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#room-number)
-    * [Name](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#name)
- * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc-settings)
-    * [Camera Movement Speed](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#camera-movement-speed)
-    * [Selection Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#selection-type)
+* [The UI](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#the-ui)
+ * [Hierarchy View](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-view)
+ * [Viewport](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#viewport)
+ * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#collision-properties)
+    * [Camera](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#camera)
+    * [Collision](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#collision)
+    * [Misc](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#misc)
+    * [Path](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#path)
+ * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-settings)
+    * [Terrain Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#terrain-type)
+    * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#room-number)
+    * [Name](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#name)
+ * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#misc-settings)
+    * [Camera Movement Speed](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#camera-movement-speed)
+    * [Selection Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#selection-type)
 
 <br>
 <br>
@@ -38,7 +38,7 @@ The DZB collision format includes a hierarchy that enables triangles to be group
 
 There are two levels to the hierarchy - **category** and **group.** Categories are the upper level, while groups are their children. In addition, categories do not have any triangles assigned to them - only groups do.
 
-Each category is represented in the Hierarchy View as a node on the root of the treeview. Each group is a node attached to a category. There are a couple of properties associated with these nodes in the hierarchy. They are covered in [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings).
+Each category is represented in the Hierarchy View as a node on the root of the treeview. Each group is a node attached to a category. There are a couple of properties associated with these nodes in the hierarchy. They are covered in [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-settings).
 
 ##Viewport
 
