@@ -1,4 +1,4 @@
-This page documents how the editor's UI works.
+This page is an overview of the editor's functionality and properties.
 
 **Table of Contents**
 
