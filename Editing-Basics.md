@@ -6,6 +6,10 @@ This page documents how the editor's UI works.
  * [Hierarchy View](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-view)
  * [Viewport](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#viewport)
  * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision-properties)
+    * [Camera](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#camera)
+    * [Collision](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision)
+    * [Misc](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc)
+    * [Path](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#path)
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
     * [Terrain Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#terrain-type)
     * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#room-number)
@@ -63,7 +67,15 @@ CTRL+Q | Recategorize selected triangles into new category
 
 ##Collision Properties
 
-To-do
+This details the properties of the currently selected triangle(s).
+
+###Camera
+
+###Collision
+
+###Misc
+
+###Path
 
 ##Hierarchy Settings
 
