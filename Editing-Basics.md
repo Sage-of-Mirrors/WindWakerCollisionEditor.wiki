@@ -30,7 +30,11 @@ The collision editor's UI is divided into several parts in order to represent th
 
 ##Hierarchy View
 
-To-do
+The DZB collision format includes a hierarchy that enables triangles to be grouped together for faster collision detection, and also for organization when editing the file. The hierarchy loaded from the file (or generated when a DAE or OBJ model is imported) is displayed in this panel.
+
+There are two levels to the hierarchy - **category** and **group.** Categories are the upper level, while groups are their children. In addition, categories do not have any triangles assigned to them - only groups do.
+
+Each category is represented in the Hierarchy View as a node on the root of the treeview. Each group is a node attached to a category. There are a couple of properties associated with these nodes in the hierarchy. They are covered in [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings).
 
 ##Viewport
 
