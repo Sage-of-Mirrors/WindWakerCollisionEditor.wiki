@@ -37,9 +37,9 @@ Input | Action
     D | Move right
     Q | Move down
     E | Move up
+Press and hold SPACEBAR while moving | Boost current movement speed
     R | Change triangle selection type (Triangle -> Group -> Category)
     F | Focus camera on selected triangles
-Press and hold SPACEBAR while moving | Boost current movement speed
     + | Increase base movement speed
     - | Decrease base movement speed
 Right Click | Select/deselect triangle
