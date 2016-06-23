@@ -7,6 +7,9 @@ This page documents how the editor's UI works.
  * [Viewport](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#viewport)
  * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision-properties)
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
+    * [Surface Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#surface-type)
+    * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#room-number)
+    * [Name](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#name)
  * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc-settings)
     * [Camera Movement Speed](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#camera-movement-speed)
     * [Selection Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#selection-type)
@@ -27,9 +30,11 @@ The collision editor's UI is divided into several parts in order to represent th
 
 ##Hierarchy View
 
+To-do
+
 ##Viewport
 
-The viewport displays the currently loaded collision mesh. 
+The viewport displays the currently loaded collision mesh. Since the collision data is based on triangles, the model is displayed as a collection of them. Below is a table showing what each key does when pressed in the viewport.
 
 Input | Action
   --- | ---
@@ -54,7 +59,27 @@ CTRL+Q | Recategorize selected triangles into new category
 
 ##Collision Properties
 
+To-do
+
 ##Hierarchy Settings
+
+This shows data for the currently selected node in the Hierarchy View. There are three fields: Surface Type, Room Number, and Name.
+
+###Surface Type
+
+This is the most important property in this panel. It determines if the node and all of its children act like solid ground, water, or lava. This is the only place that this is specified - **it is not specified in Collision Properties!**
+
+Note that no matter what the surface types of children associated with a node are set to, they will always have the surface type of their parent node.
+
+###Room Number
+
+This is the index of the room that the collision model will be used in - 0, 1, 2, etc. While it is currently unknown if this is an important field, it is recommended to make sure that this number matches with the room it represents when working in multi-room scenes.
+
+For example, Outset Island's collision has this value set to 44, since its room index is 44. The archive containing it is called room44.arc.
+
+###Name
+
+This is the name of the node, which is displayed in the Hierarchy View. It can be changed by clicking in the box and typing in a new name.
 
 ##Misc. Settings
 
