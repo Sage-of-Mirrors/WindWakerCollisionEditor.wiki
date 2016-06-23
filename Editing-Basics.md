@@ -1,6 +1,11 @@
 **Table of Contents**
 
 * [The UI](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#the-ui)
+ * [Hierarchy View](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-view)
+ * [Viewport](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#viewport)
+ * [Collision Properties](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#collision-properties)
+ * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#hierarchy-settings)
+ * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editing-Basics#misc-settings)
 
 ![The editor](http://i.imgur.com/Yaz7QUS.png)
 
@@ -8,8 +13,18 @@
 
 The collision editor's UI is divided into several parts in order to represent the collision data and make editing easier. In the image above, these parts are labeled with numbers. These elements of the UI are described below.
 
-* **1.** **Hierarchy View**
-* **2.** **Viewport**
-* **3.** **Collision Properties**
-* **4.** **Hierarchy Settings**
-* **5.** **Misc. Settings**
+* **1.** **Hierarchy View** - Native collision data includes a hierarchy for classifying collision triangles and speeding up collision detection. This window displays that hierarchy.
+* **2.** **Viewport** - This window displays the actual model geometry that is being edited. Triangles in the model can be selected by clicking on them.
+* **3.** **Collision Properties** - This panel shows the properties for the currently selected triangle(s). All of the fields here can be edited.
+* **4.** **Hierarchy Settings** - When a part of the hierarchy in the Hierarchy View is selected, this panel shows the editable data for that part. It is possible to rename the node and change its assigned room number, but the most important aspect here is Terrain Type, which determines if this node and all of its children represent solid, water, or lava ground types.
+* **5.** **Misc. Settings** - This panel shows the current speed that the camera moves at, along with the current triangle selection type.
+
+##Hierarchy View
+
+##Viewport
+
+##Collision Properties
+
+##Hierarchy Settings
+
+##Misc. Settings
