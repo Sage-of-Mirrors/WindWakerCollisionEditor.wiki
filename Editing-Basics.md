@@ -67,7 +67,9 @@ CTRL+Q | Recategorize selected triangles into new category
 
 ##Collision Properties
 
-This details the properties of the currently selected triangle(s).
+This details the properties of the currently selected triangle(s). Since multiple triangles' properties can be set at the same time, any fields that differ between the selected triangles are shown in the panel as either -1 (for numeric properties) or "multi" (for enumerated properties).
+
+The most well-documented of the following sections is Collision. There are still some gaps in our knowledge of what the rest of the data does.
 
 ###Camera
 
@@ -75,7 +77,17 @@ This details the properties of the currently selected triangle(s).
 
 ###Misc
 
+These two properties are seemingly useless.
+
+* **Environment Color Index:** When Link collides with triangles that has this property set to something other than 255, the scene's environmental lighting will change to that of the index that this property specifies. This seems to go unused in the final game, as there is an object (ky_tag) that can do something similar.
+* **Link Number:** This doesn't seem to do anything, but the name, derived from the game's symbol map, suggests it is (or was) supposed to set the spawn point for Link to appear at when he steps on a triangle.
+
 ###Path
+
+It appears that collision can force Link to move along a path defined in the scene.
+
+* **Path Index:** The index of a path in the scene for link to follow.
+* **Waypoint Index:** Not entirely known. It may be the waypoint within the path defined above for Link to start at or move towards.
 
 ##Hierarchy Settings
 
