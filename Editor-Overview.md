@@ -75,17 +75,16 @@ The most well-documented of the following sections is Collision. There are still
 
 Collision can affect the camera in several ways.
 
-* **Cam Move BG:**
-* **Camera Behavior:**
-* **Camera ID:**
-* **Camera Index:**
+* **Cam Move BG:** This property controls how the camera will move when Link steps onto the triangle. Particularly, it seems to dictate how far the camera will pull out or zoom in.
+* **Camera Behavior:** This determines if the camera can clip through the collision. 0 appears to be the default, and means that the camera will not go through the collision mesh; 1 and above seem to indicate that the camera can go through the mesh.
+* **Camera ID:** The purpose of this field is unknown.
+* **Camera Index:** This property specifies a CAMR element from the room or scene's object layout to put the camera at when Link steps on the Triangle. The camera will stay at that position until Link steps onto a triangle with a different camera index.
 
 ###Collision
 
 These are the major properties, including what material the triangle acts like and how Link can interact with it.
 
 * **Attribute Type:** This is what material the triangle is. This affects the particles that appear from it when it is struck with a weapon. **Important: Though there are a couple of attribute types called water, they do not actually change the triangle to act like water. This is controlled by Terrain Type in the Hierarchy Settings!**
-<br>
 * **Exit Index:** When this is anything below 63, the triangle will cause the game to switch from the current scene to another scene specified by the exit data at this index. For no exit, keep this value at 63.
 * **Ground Type:** This determines how Link interacts with the triangle as ground. Many of the values are currently unknown, but the ones that are known are forcing Link to hang from a ledge rather than jump off of it, forcing Link to respawn, and some kind of identifier for slopes.
 * **Sound Effects:** This is what sound effects are played when the triangle is walked on or struck by a weapon.
