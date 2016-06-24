@@ -85,7 +85,7 @@ Collision can affect the camera in several ways.
 These are the major properties, including what material the triangle acts like and how Link can interact with it.
 
 * **Attribute Type:** This is what material the triangle is. This affects the particles that appear from it when it is struck with a weapon. **Important: Though there are a couple of attribute types called water, they do not actually change the triangle to act like water. This is controlled by Terrain Type in the Hierarchy Settings!**
-* **Exit Index:** When this is anything below 63, the triangle will cause the game to switch from the current scene to another scene specified by the exit data at this index. For no exit, keep this value at 63.
+* **Exit Index:** When this is anything below 63, the triangle will cause the game to switch from the current scene to another scene specified by the SCLS exit data in either the DZS or the DZR. For no exit, keep this value at 63.
 * **Ground Type:** This determines how Link interacts with the triangle as ground. Many of the values are currently unknown, but the ones that are known are forcing Link to hang from a ledge rather than jump off of it, forcing Link to respawn, and some kind of identifier for slopes.
 * **Sound Effects:** This is what sound effects are played when the triangle is walked on or struck by a weapon.
 * **Special Type:** Like ground type above, many of the values for this property are unknown. What is known is that there are two variants of a type that forces Link to slide down the triangle, and a type that prevents Link from sidling against it.
