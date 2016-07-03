@@ -12,7 +12,7 @@ This page is an overview of the editor's functionality and properties.
     * [Path](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#path)
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-settings)
     * [Terrain Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#terrain-type)
-    * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#room-table-index)
+    * [Room Table Index](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#room-table-index)
     * [Name](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#name)
  * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#misc-settings)
     * [Camera Movement Speed](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#camera-movement-speed)
