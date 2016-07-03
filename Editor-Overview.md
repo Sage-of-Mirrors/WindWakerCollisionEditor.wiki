@@ -12,7 +12,7 @@ This page is an overview of the editor's functionality and properties.
     * [Path](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#path)
  * [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-settings)
     * [Terrain Type](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#terrain-type)
-    * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#room-number)
+    * [Room Number](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#room-table-index)
     * [Name](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#name)
  * [Misc. Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#misc-settings)
     * [Camera Movement Speed](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#camera-movement-speed)
@@ -107,7 +107,7 @@ It appears that collision can force Link to move along a path defined in the sce
 
 ##Hierarchy Settings
 
-This shows data for the currently selected node in the Hierarchy View. There are three fields: Surface Type, Room Number, and Name.
+This shows data for the currently selected node in the Hierarchy View. There are three fields: Surface Type, Room Table Index, and Name.
 
 ###Terrain Type
 
@@ -115,11 +115,11 @@ This is the most important property in this panel. It determines if the node and
 
 Note that no matter what the terrain types of children associated with a node are set to, they will always have the surface type of their parent node.
 
-###Room Number
+###Room Table Index
 
-This is the index of the room that the collision model will be used in - 0, 1, 2, etc. While it is currently unknown if this is an important field, it is recommended to make sure that this number matches with the room it represents when working in multi-room scenes.
+For maps that have more than one room, the global object set-up has a section called "RTBL", which is short for "Room Table." This table tells the game what rooms adjacent to the room Link is currently in to load. This function is useful because it allows the game to load rooms that Link is likely to go into, and thus makes actually going into those rooms smoother without the risk of a drop in framerate.
 
-For example, Outset Island's collision has this value set to 44, since its room index is 44. The archive containing it is called room44.arc.
+This value is typically the index of the room the collision mesh belongs to, but in some cases the Room Table index might be another entry that loads rooms different from those that the table entry that shares the room's index.
 
 ###Name
 
