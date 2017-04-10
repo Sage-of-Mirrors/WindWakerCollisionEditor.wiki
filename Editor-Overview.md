@@ -22,7 +22,7 @@ This page is an overview of the editor's functionality and properties.
 <br>
 ![The editor](http://i.imgur.com/E8VUpAI.png)
 
-* * * The UI
+# The UI
 
 The collision editor's UI is divided into several parts in order to represent the collision data and make editing easier. In the image above, these parts are labeled with numbers. These elements of the UI are described below.
 
