@@ -45,9 +45,9 @@ Each category is represented in the Hierarchy View as a node on the root of the 
 The viewport displays the currently loaded collision mesh. Since the collision data is based on triangles, the model is displayed as a collection of them. Below is a table showing what each key does when pressed while the viewport is in focus.
 
 Input | Action
-  --- | ---
-    W | Move forward
-    A | Move left
+--- | ---
+W | Move forward
+A | Move left
     S | Move backward
     D | Move right
     Q | Move down
