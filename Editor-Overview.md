@@ -20,7 +20,7 @@ This page is an overview of the editor's functionality and properties.
 
 <br>
 <br>
-![The editor](http://i.imgur.com/E8VUpAI.png)
+! [The editor](http://i.imgur.com/E8VUpAI.png)
 
 # The UI
 
@@ -32,7 +32,7 @@ The collision editor's UI is divided into several parts in order to represent th
 * **4.** **Hierarchy Settings** - When a part of the hierarchy in the Hierarchy View is selected, this panel shows the editable data for that part. It is possible to rename the node and change its assigned room number, but the most important aspect here is Terrain Type, which determines if this node and all of its children represent solid, water, or lava ground types.
 * **5.** **Misc. Settings** - This panel shows the current speed that the camera moves at, along with the current triangle selection type.
 
-## Hierarchy View##
+## Hierarchy View
 
 The DZB collision format includes a hierarchy that enables triangles to be grouped together for faster collision detection, and also for organization when editing the file. The hierarchy loaded from the file (or generated when a DAE or OBJ model is imported) is displayed in this panel.
 
@@ -40,7 +40,7 @@ There are two levels to the hierarchy - **category** and **group.** Categories a
 
 Each category is represented in the Hierarchy View as a node on the root of the treeview. Each group is a node attached to a category. There are a couple of properties associated with these nodes in the hierarchy. They are covered in [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-settings).
 
-## Viewport##
+## Viewport
 
 The viewport displays the currently loaded collision mesh. Since the collision data is based on triangles, the model is displayed as a collection of them. Below is a table showing what each key does when pressed while the viewport is in focus.
 
@@ -71,7 +71,7 @@ This details the properties of the currently selected triangle(s). Since multipl
 
 The most well-documented of the following sections is Collision. There are still some gaps in our knowledge of what the rest of the data does.
 
-### Camera##
+### Camera
 
 Collision can affect the camera in several ways.
 
@@ -80,7 +80,7 @@ Collision can affect the camera in several ways.
 * **Camera ID:** The purpose of this field is unknown.
 * **Camera Index:** This property specifies a CAMR element from the room or scene's object layout to put the camera at when Link steps on the Triangle. The camera will stay at that position until Link steps onto a triangle with a different camera index.
 
-### Collision##
+### Collision
 
 These are the major properties, including what material the triangle acts like and how Link can interact with it.
 
@@ -91,14 +91,14 @@ These are the major properties, including what material the triangle acts like a
 * **Special Type:** Like ground type above, many of the values for this property are unknown. What is known is that there are two variants of a type that forces Link to slide down the triangle, and a type that prevents Link from sidling against it.
 * **Wall Type:** This is how Link interacts with the triangle as a wall. The main ones used appear to be generic climbable (Link can move in all directions on the wall), an actual wall, grabable (used for movable blocks), and ladder climbable (Link can only move up and down on the wall).
 
-### Misc###
+### Misc
 
 These two properties are seemingly useless.
 
 * **Environment Color Index:** When Link collides with triangles that has this property set to something other than 255, the scene's environmental lighting will change to that of the index that this property specifies. This seems to go unused in the final game, as there is an object (ky_tag) that can do something similar.
 * **Link Number:** This doesn't seem to do anything, but the name, derived from the game's symbol map, suggests it is (or was) supposed to set the spawn point for Link to appear at when he steps on a triangle.
 
-### Path ###
+### Path
 
 It appears that collision can force Link to move along a path defined in the scene.
 
