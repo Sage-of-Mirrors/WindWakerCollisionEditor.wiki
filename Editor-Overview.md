@@ -20,7 +20,8 @@ This page is an overview of the editor's functionality and properties.
 
 <br>
 <br>
-! [The editor](http://i.imgur.com/E8VUpAI.png)
+
+![The editor](http://i.imgur.com/E8VUpAI.png)
 
 # The UI
 
