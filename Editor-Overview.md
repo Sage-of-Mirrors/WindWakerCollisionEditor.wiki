@@ -32,7 +32,7 @@ The collision editor's UI is divided into several parts in order to represent th
 * **4.** **Hierarchy Settings** - When a part of the hierarchy in the Hierarchy View is selected, this panel shows the editable data for that part. It is possible to rename the node and change its assigned room number, but the most important aspect here is Terrain Type, which determines if this node and all of its children represent solid, water, or lava ground types.
 * **5.** **Misc. Settings** - This panel shows the current speed that the camera moves at, along with the current triangle selection type.
 
-##Hierarchy View##
+## Hierarchy View##
 
 The DZB collision format includes a hierarchy that enables triangles to be grouped together for faster collision detection, and also for organization when editing the file. The hierarchy loaded from the file (or generated when a DAE or OBJ model is imported) is displayed in this panel.
 
@@ -40,7 +40,7 @@ There are two levels to the hierarchy - **category** and **group.** Categories a
 
 Each category is represented in the Hierarchy View as a node on the root of the treeview. Each group is a node attached to a category. There are a couple of properties associated with these nodes in the hierarchy. They are covered in [Hierarchy Settings](https://github.com/Sage-of-Mirrors/WindWakerCollisionEditor/wiki/Editor-Overview#hierarchy-settings).
 
-##Viewport##
+## Viewport##
 
 The viewport displays the currently loaded collision mesh. Since the collision data is based on triangles, the model is displayed as a collection of them. Below is a table showing what each key does when pressed while the viewport is in focus.
 
@@ -65,13 +65,13 @@ CTRL+Right Click | Select multiple triangles
 CTRL+G | Regroup selected triangles into new group
 CTRL+Q | Recategorize selected triangles into new category
 
-##Collision Properties##
+## Collision Properties##
 
 This details the properties of the currently selected triangle(s). Since multiple triangles' properties can be set at the same time, any fields that differ between the selected triangles are shown in the panel as either -1 (for numeric properties) or "multi" (for enumerated properties).
 
 The most well-documented of the following sections is Collision. There are still some gaps in our knowledge of what the rest of the data does.
 
-###Camera##
+### Camera##
 
 Collision can affect the camera in several ways.
 
@@ -80,7 +80,7 @@ Collision can affect the camera in several ways.
 * **Camera ID:** The purpose of this field is unknown.
 * **Camera Index:** This property specifies a CAMR element from the room or scene's object layout to put the camera at when Link steps on the Triangle. The camera will stay at that position until Link steps onto a triangle with a different camera index.
 
-###Collision##
+### Collision##
 
 These are the major properties, including what material the triangle acts like and how Link can interact with it.
 
@@ -91,41 +91,41 @@ These are the major properties, including what material the triangle acts like a
 * **Special Type:** Like ground type above, many of the values for this property are unknown. What is known is that there are two variants of a type that forces Link to slide down the triangle, and a type that prevents Link from sidling against it.
 * **Wall Type:** This is how Link interacts with the triangle as a wall. The main ones used appear to be generic climbable (Link can move in all directions on the wall), an actual wall, grabable (used for movable blocks), and ladder climbable (Link can only move up and down on the wall).
 
-###Misc###
+### Misc###
 
 These two properties are seemingly useless.
 
 * **Environment Color Index:** When Link collides with triangles that has this property set to something other than 255, the scene's environmental lighting will change to that of the index that this property specifies. This seems to go unused in the final game, as there is an object (ky_tag) that can do something similar.
 * **Link Number:** This doesn't seem to do anything, but the name, derived from the game's symbol map, suggests it is (or was) supposed to set the spawn point for Link to appear at when he steps on a triangle.
 
-###Path###
+### Path ###
 
 It appears that collision can force Link to move along a path defined in the scene.
 
 * **Path Index:** The index of a path in the scene for link to follow.
 * **Waypoint Index:** Not entirely known. It may be the waypoint within the path defined above for Link to start at or move towards.
 
-##Hierarchy Settings
+## Hierarchy Settings
 
 This shows data for the currently selected node in the Hierarchy View. There are three fields: Surface Type, Room Table Index, and Name.
 
-###Terrain Type
+### Terrain Type
 
 This is the most important property in this panel. It determines if the node and all of its children act like solid ground, water, or lava. This is the only place that this is specified - **it is not specified in Collision Properties!**
 
 Note that no matter what the terrain types of children associated with a node are set to, they will always have the surface type of their parent node.
 
-###Room Table Index
+### Room Table Index
 
 For maps that have more than one room, the global object set-up has a section called "RTBL", which is short for "Room Table." This table tells the game what rooms adjacent to the room Link is currently in to load. This function is useful because it allows the game to load rooms that Link is likely to go into, and thus makes actually going into those rooms smoother without the risk of a drop in framerate.
 
 This value is typically the index of the room the collision mesh belongs to, but in some cases the Room Table index might be another entry that loads rooms different from those that the table entry that shares the room's index.
 
-###Name
+### Name
 
 This is the name of the node, which is displayed in the Hierarchy View. It can be changed by clicking in the box and typing in a new name.
 
-##Misc. Settings
+## Misc. Settings
 
 The Misc. Settings panel displays two fields: Camera Movement Speed and Selection Type.
 
